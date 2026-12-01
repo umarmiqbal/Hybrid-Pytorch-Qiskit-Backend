@@ -1,0 +1,13 @@
+circuit,path,qubits,status,error
+cx_control_zero,dense,2,PASS,
+cx_control_zero,MPS,2,PASS,
+cx_control_one,dense,2,PASS,
+cx_control_one,MPS,2,PASS,
+bell_state,dense,2,PASS,
+bell_state,MPS,2,PASS,
+nonadjacent_cx,dense,3,PASS,
+nonadjacent_cx,MPS,3,PASS,
+swap_and_cx,dense,3,PASS,
+swap_and_cx,MPS,3,PASS,
+mixed_gates,dense,4,PASS,
+mixed_gates,MPS,4,PASS,
